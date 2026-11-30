@@ -71,7 +71,7 @@ spec:
         sectionName: https
   volumeMounts:
     - name: chatgpt-tokens
-      mountPath: /home/nonroot/.config/litellm/chatgpt
+      mountPath: /app/.config/litellm/chatgpt
   volumes:
     - name: chatgpt-tokens
       persistentVolumeClaim:
