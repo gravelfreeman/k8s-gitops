@@ -30,6 +30,7 @@ spec:
     - name: intel-gpu-driver
   values:
     enableMonitoring: false
+    logLevel: 3
     name: i915
     nodeFeatureRule: false
     nodeSelector:
