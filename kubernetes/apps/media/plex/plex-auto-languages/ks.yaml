@@ -10,7 +10,7 @@ spec:
   components:
     - ../../../../../components/common/app/shared
   dependsOn:
-    - name: clusterplex
+    - name: plex-server
   interval: 1h
   path: kubernetes/apps/media/plex/plex-auto-languages/app
   postBuild:

@@ -11,7 +11,7 @@ spec:
     - ../../../../../components/common/app/shared
     - ../../../../../components/volsync
   dependsOn:
-    - name: clusterplex
+    - name: plex-server
     - name: external-secrets-store
     - name: openebs
     - name: rook-ceph-cluster

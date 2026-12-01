@@ -12,9 +12,6 @@ spec:
     - name: volsync
   interval: 1h
   path: kubernetes/components/common
-  postBuild:
-    substitute:
-      POD_SECURITY_ENFORCE: baseline
   prune: false
   sourceRef:
     kind: GitRepository
