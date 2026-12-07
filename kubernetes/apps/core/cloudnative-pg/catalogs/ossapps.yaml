@@ -9,4 +9,4 @@ metadata:
 spec:
   images:
     - major: 18
-      image: docker.io/ossapps/postgres:18.3-trixie@sha256:6f057a7b35ece59fa6b2beba1bf694539fb33ba4b9a42de0de13322ea5db5c48
+      image: docker.io/ossapps/postgres:18.7-trixie@sha256:145d3ebd223af3b7b8e5fee433b1b53dec5d443111861dadcb532da2f2658e46
