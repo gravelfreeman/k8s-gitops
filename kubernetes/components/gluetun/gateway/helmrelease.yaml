@@ -30,7 +30,7 @@ spec:
           ip-forward:
             image: &gluetunImage
               repository: ghcr.io/qdm12/gluetun
-              tag: latest@sha256:80faf355d0449c1074db78fdde44601cacf177f00e00f200cc315d0a9fcebd83
+              tag: latest@sha256:5ab930829313abb010bd8fbbaff540542568e3e2ee807467539655b1e8edc2d0
             command: ["/bin/sh", "-ec"]
             args: ["sysctl -w net.ipv4.ip_forward=1"]
             securityContext:
