@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/tuxpeople/jdownloader-headless
-              tag: 3.1.0@sha256:d9c8cfd2a8d660396bf4093f0db26c58017e913dd55e83202737f61385b08c30
+              tag: 3.1.0@sha256:ddc5239e5a8ab7c6a538fa3b9217d74cc9b09a1c37c6eefdbca029b35f57e2b7
             envFrom:
               - secretRef:
                   name: jdownloader-app-secret
