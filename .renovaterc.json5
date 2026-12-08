@@ -17,9 +17,9 @@
     ":semanticCommits",
     ":timezone(America/Montreal)",
   ],
-  dependencyDashboardTitle: "Renovate Dashboard",
-  // Renovate currently updates dependencies only from these repository roots.
-  // Keep local tooling, vendored skills, and infrastructure sources out of scans.
+  dependencyDashboard: {
+    title: "Renovate Dashboard",
+  },
   ignorePaths: [
     "**/resources/**",
     ".agents/**",
