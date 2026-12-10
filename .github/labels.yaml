@@ -1,0 +1,29 @@
+---
+# Areas
+- name: area/bootstrap
+  color: "0e8a16"
+- name: area/components
+  color: "0e8a16"
+- name: area/devcontainer
+  color: "0e8a16"
+- name: area/flux
+  color: "0e8a16"
+- name: area/github
+  color: "0e8a16"
+- name: area/kubernetes
+  color: "0e8a16"
+- name: area/renovate
+  color: "0e8a16"
+- name: area/taskfiles
+  color: "0e8a16"
+- name: area/talos
+  color: "0e8a16"
+# Types
+- name: type/major
+  color: "f6412d"
+- name: type/minor
+  color: "ff9800"
+- name: type/patch
+  color: "ffeC19"
+- name: type/digest
+  color: "ffeC19"
