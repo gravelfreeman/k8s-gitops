@@ -9,7 +9,7 @@ spec:
     name: poznote-mcp-secret
     key: POZNOTE_MCP_AUTH_TOKEN
   workload:
-    image: ghcr.io/timothepoznanski/poznote-mcp:6.135.0-beta@sha256:3575fd63a5e698fe64a8cb28b8f612ab9fc998f82507185238b3468917769bcb
+    image: ghcr.io/timothepoznanski/poznote-mcp:7.0.0-beta@sha256:82608480bcada1f9a2b812aa25b2e52aa9df6d0b27f2592a59bbe5da540140d7
     port: 8045
     env:
       - name: POZNOTE_API_URL
