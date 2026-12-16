@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/rommapp/romm
-              tag: 4.9.0-alpha.2@sha256:1a6972b2b32c42352202d863bbc85197f3b71f2ce52564a459a5c0c3f59a0726
+              tag: 5.5.0-alpha.2@sha256:8b2938cef9802bfd6cf5d70f6492f8a3258554a8c71bb4c31e5e0df9ff829687
             env:
               DB_HOST: romm-cnpg-rw
               DB_PORT: 5432
