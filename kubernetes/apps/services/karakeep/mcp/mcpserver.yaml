@@ -6,7 +6,7 @@ metadata:
 spec:
   transport: sse
   workload:
-    image: ghcr.io/supercorp-ai/supergateway:3.4.3@sha256:095acf4471e142553c1a5514aa5e480abbc5885d00549d4a3481cc70eac53889
+    image: ghcr.io/supercorp-ai/supergateway:4.5.0@sha256:ad72be5e9fa6e12ca2b332cd63f4334a78374b95b7efc7229ff243d33b0b707f
     args:
       - --stdio
       - npx -y @karakeep/mcp@0.33.0
