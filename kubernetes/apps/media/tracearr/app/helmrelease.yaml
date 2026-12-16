@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/connorgallopo/tracearr
-              tag: 2.9.0@sha256:ad6564acea7bc2e00837bde2c93c60de688384b2795128e5c9e277fe51f5885a
+              tag: 3.3.3@sha256:9c5e8eda9bf4e7578b5d46fc88a2d33394ec33aec29115d7aed5d18fc38f01cb
             env:
               NODE_ENV: production
               OIDC_CLIENT_ID: 3cd6c47f-3033-4a2d-a0a0-e950ae63b311
