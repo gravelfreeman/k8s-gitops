@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/docling-project/docling-serve-cpu
-              tag: v1.41.0@sha256:01150ae379e663bfd8667a499d056f0ec6464fc2952c5ca01f7af58216239453
+              tag: v1.43.0@sha256:1e16b2a58b0c54aece1b2fbed1f6fa6c9934d6b35222fd4678dd4f92aaecb731
             env:
               DOCLING_SERVE_DEFAULT_PICTURE_DESCRIPTION_PRESET: docling
               DOCLING_SERVE_ENABLE_REMOTE_SERVICES: true
