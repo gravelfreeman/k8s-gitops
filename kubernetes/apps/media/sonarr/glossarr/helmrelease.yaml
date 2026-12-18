@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/matt-rgx/glossarr
-              tag: v1.3.0@sha256:ebd319d8a0caa37cf1c3a1751cfc19458431ab9f70043cd1b6c27f645ea1ee18
+              tag: 1.7.0@sha256:e7b09d5e86d6c2e4defac831d664987246fd02d96b3169ff3859e55764ae6da6
             env:
               CERT_DIR: /certs
               GLOSSARR_PORT: 443
