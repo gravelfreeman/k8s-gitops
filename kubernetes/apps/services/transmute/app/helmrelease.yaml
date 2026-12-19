@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/transmute-app/transmute
-              tag: 2.1.1@sha256:87b669d835d9e68bdbc4082ab061cb361cd3ecee69c14ccfa9a3814d326b6707
+              tag: 2.5.0@sha256:aa28bf8ec758768fb233b3aa23f46feb9517b58240052111c2652f4879fcb6f6
             env:
               DATA_DIR: /data
               APP_URL: https://transmute.${DOMAIN_0}
