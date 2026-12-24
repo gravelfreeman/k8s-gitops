@@ -21,7 +21,7 @@ spec:
           app:
             image:
               repository: docker.io/rfsbraz/deleterr
-              tag: 0.3.4@sha256:8ce5fac9169396fae394381e4523945d2464640214e0d384bd28454fdd19ab9b
+              tag: 0.3.8@sha256:f433e3ddd5b206778303124413f4783100a585387226cc0ec2a6a6fe9a1b3278
             env:
               PLEXAPI_CONFIG_PATH: /config/plexapi.ini
             envFrom:
