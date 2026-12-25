@@ -5,7 +5,7 @@ metadata:
   name: unifi
 spec:
   workload:
-    image: ghcr.io/sirkirby/unifi-network-mcp:0.50.3@sha256:33ceb50cf878b80250d56f259ea73b08de54e689a217a0ae780c7c1441fd02a2
+    image: ghcr.io/sirkirby/unifi-network-mcp:0.64.0@sha256:295d69498b200615f5516ba97eb81ebe51ac25ed9ba07c9b915d0aab8e3963cf
     port: 3000
     env:
       - name: UNIFI_NETWORK_HOST
