@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/searxng/searxng
-              tag: 2026.10.19-d47cb96bf@sha256:d81e14a4328ba7a57f297dff0472be629d30bf29580406c0d5b3bdab563c9bed
+              tag: 2026.12.26-351ea65e1@sha256:27a13eaba790db540066cde2a9de11fb2fe1b57dccea0c18da84dea054d989e6
             env:
               SEARXNG_BASE_URL: https://search.${DOMAIN_0}
               SEARXNG_VALKEY_URL:
