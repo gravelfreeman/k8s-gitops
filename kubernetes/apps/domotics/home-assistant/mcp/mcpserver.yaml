@@ -6,7 +6,7 @@ metadata:
 spec:
   alias: home_assistant
   workload:
-    image: ghcr.io/homeassistant-ai/ha-mcp:8.7.0@sha256:600677bbd7574dfb59682e40d6945f73fcc8852d3684b3671506602473942448
+    image: ghcr.io/homeassistant-ai/ha-mcp:10.0.0@sha256:887d30844fd634ac8c3204957e3f9d84c3587c62d35bdcbcd2547b51824b9aec
     command: [ha-mcp-web]
     port: 8086
     env:
