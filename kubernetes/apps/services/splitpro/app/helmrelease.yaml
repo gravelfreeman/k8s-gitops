@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ossapps/splitpro
-              tag: v2.1.6@sha256:dc6914ed24a7d595dfc74eaecc649f24336856ae517deca2f10f35da6faa5ac6
+              tag: v2.2.1@sha256:6dd8c81be608a38658c433a917dc5b37882684dcde7d907d8182be6714d935bf
             env:
               PORT: &httpPort 3000
               DATABASE_URL:
