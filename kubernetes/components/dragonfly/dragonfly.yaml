@@ -5,7 +5,7 @@ kind: Dragonfly
 metadata:
   name: ${APP}-dragonfly
 spec:
-  image: ghcr.io/dragonflydb/dragonfly:latest@sha256:563b19c32763003629516770f6123fbd04b18eaa4946d24f51394a9239652dfa
+  image: ghcr.io/dragonflydb/dragonfly:latest@sha256:1f5c74618ca66f2ea4fe132ea3e4921ca704ac21b85f917cb5488924b948bafc
   replicas: 1
   podSecurityContext:
     runAsNonRoot: true
