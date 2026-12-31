@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/bennyborn/my-own-jdownloader
-              tag: 1.1.0@sha256:8cc3d644a4439be06f9a9d064f4c8127f91cac20305fab988a427c9d3c3137d6
+              tag: 1.2.2@sha256:32911babf2418a02d5d07841a5f8c6b4dc0b6530c11dbdc6211ad0d0ada7a4bb
             command: [node]
             args: [backend/dist/index.js]
             env:
