@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/autobrr/autobrr
-              tag: v1.92.0@sha256:31e3bddf14c9e9ade98610b3f105626dbc67e99b9574e03f3c3866dac01f5fb4
+              tag: v1.95.0@sha256:9764a8e2e3a9a7a001c1ca7fb31a3df1fcdf3e7415d13a6980107d71550a97df
             env:
               AUTOBRR__OIDC_ENABLED: true
               AUTOBRR__OIDC_ISSUER: https://id.${DOMAIN_0}
