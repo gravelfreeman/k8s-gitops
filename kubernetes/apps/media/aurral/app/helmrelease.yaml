@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/lklynet/aurral
-              tag: 3.3.0@sha256:8804166fbf0131594d357c0474794d2428100dc9e5055d026bbc7c90e2343c32
+              tag: 3.6.0@sha256:e08ebec9a4c3a81de7f6faad1e8ce9272b70d82e1bb2ed0feaaf9f4005adaa7a
             env:
               AURRAL_DATA_DIR: /data
               AURRAL_PUBLIC_URL: https://aurral.${DOMAIN_1}
